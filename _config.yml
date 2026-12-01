@@ -7,7 +7,7 @@
 
 # Site Settings
 title                    : "Lunjun Liu (刘伦君)"
-description              : "Ph.D. student in Wuhan University. Focusing on RL and LLMs."
+description              : "Ph.D. student at Wuhan University researching LLM and RL agents, with a focus on Agentic Memory and Multi-agent Collaboration."
 repository               : "liulunjun/liulunjun.github.io"
 google_scholar_stats_use_cdn : false
 
